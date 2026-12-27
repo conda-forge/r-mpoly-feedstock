@@ -3,7 +3,7 @@
 
 package:
   name: r-mpoly
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dbef5aff839d567c5a7e697dfb70f116832501aec79364779caf827796b50cca
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
